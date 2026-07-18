@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="GiftMe">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff7eb3" />
+      <stop offset="1" stop-color="#8a5cff" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)" />
+  <g>
+    <rect x="146" y="226" width="220" height="148" rx="18" fill="#ffffff" />
+    <rect x="128" y="186" width="256" height="56" rx="16" fill="#ffffff" />
+    <rect x="238" y="186" width="36" height="188" fill="#7c4dff" />
+    <ellipse cx="222" cy="160" rx="36" ry="24" fill="#7c4dff" />
+    <ellipse cx="290" cy="160" rx="36" ry="24" fill="#7c4dff" />
+    <circle cx="256" cy="166" r="16" fill="#6a3df0" />
+  </g>
+</svg>
